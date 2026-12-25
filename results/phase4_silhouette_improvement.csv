@@ -1,0 +1,13 @@
+Method,n_features,Silhouette,DB_index,Explained_Variance
+PCA (n=5),5,0.181,1.7215,0.4225
+PCA (n=8),8,0.1337,2.1006,0.5683
+PCA (n=10),10,0.1127,2.2937,0.6535
+PCA (n=12),12,0.23,1.8042,0.7311
+PCA (n=15),15,0.0825,2.7112,0.8371
+Variance (thresh=0.01),21,0.188,2.2735,
+Variance (thresh=0.05),21,0.188,2.2735,
+Variance (thresh=0.1),21,0.188,2.2735,
+Variance (thresh=0.2),21,0.188,2.2735,
+PCA-Domain (n=6),6,0.1863,1.7749,0.6656
+PCA-Domain (n=8),8,0.1549,2.0423,0.7995
+PCA-Domain (n=10),10,0.1356,2.2396,0.9155

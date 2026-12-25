@@ -1,0 +1,2 @@
+Algorithm,n_clusters,Silhouette Score,Davies-Bouldin Index,n_samples
+K-Means,3,0.2300,1.8042,30000
